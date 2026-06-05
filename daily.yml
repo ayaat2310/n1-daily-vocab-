@@ -1,0 +1,41 @@
+name: Daily N2/N1 Vocabulary Email
+
+on:
+  schedule:
+    # 8:00 AM Japan Standard Time (JST = UTC+9), so 23:00 UTC previous day
+    - cron: '0 23 * * *'
+  # Allows you to trigger manually from the Actions tab to test
+  workflow_dispatch:
+
+jobs:
+  send_vocab:
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write  # needed to commit the used_words.json tracker back
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run vocabulary script
+        env:
+          EMAIL_ADDRESS: ${{ secrets.EMAIL_ADDRESS }}
+          EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
+        run: python vocab.py
+
+      - name: Commit updated word tracker
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/used_words.json
+          git diff --staged --quiet || git commit -m "chore: update used words tracker [skip ci]"
+          git push

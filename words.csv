@@ -1,0 +1,61 @@
+level,kanji,reading,meaning,example,translation,collocation
+N2,把握,はあく,grasp / understand,現状を正確に把握する必要がある。,It is necessary to accurately grasp the current situation.,状況を把握する
+N2,妥当,だとう,reasonable / appropriate,その判断は妥当だと思う。,I think that judgment is reasonable.,妥当な判断
+N2,概要,がいよう,summary / outline,レポートの概要を説明してください。,Please explain the outline of the report.,概要を述べる
+N2,効率,こうりつ,efficiency,作業の効率を上げる方法を考えた。,I thought of a way to improve work efficiency.,効率を上げる
+N2,課題,かだい,issue / challenge / assignment,この問題は重要な課題だ。,This problem is an important challenge.,課題を解決する
+N2,影響,えいきょう,influence / effect,その決定は大きな影響を与えた。,That decision had a large influence.,影響を与える
+N2,根拠,こんきょ,basis / grounds / evidence,その主張には根拠がない。,That claim has no basis.,根拠を示す
+N2,認識,にんしき,recognition / understanding,問題を正しく認識することが大切だ。,It is important to correctly understand the problem.,認識を深める
+N2,促進,そくしん,promotion / acceleration,技術の発展を促進する。,Promote the development of technology.,促進する
+N2,検証,けんしょう,verification / validation,実験結果を検証した。,The experimental results were verified.,検証を行う
+N2,改善,かいぜん,improvement,システムを改善しました。,The system was improved.,改善を図る
+N2,維持,いじ,maintenance / preservation,品質を維持することが重要だ。,It is important to maintain quality.,品質を維持する
+N2,対応,たいおう,response / correspondence,問題に迅速に対応する。,Respond quickly to the problem.,対応を取る
+N2,評価,ひょうか,evaluation / assessment,この設計は高く評価された。,This design was highly evaluated.,評価を下す
+N2,確認,かくにん,confirmation / verification,データを確認してください。,Please confirm the data.,確認を取る
+N2,手順,てじゅん,procedure / steps,作業の手順を説明する。,Explain the work procedure.,手順を踏む
+N2,負担,ふたん,burden / load,作業の負担を軽減する。,Reduce the work burden.,負担を減らす
+N2,仕組み,しくみ,mechanism / structure,このシステムの仕組みを理解する。,Understand the mechanism of this system.,仕組みを理解する
+N2,現状,げんじょう,current situation / present state,現状を分析する必要がある。,It is necessary to analyze the current situation.,現状を把握する
+N2,目標,もくひょう,goal / target,目標を達成するために努力する。,Make efforts to achieve the goal.,目標を設定する
+N1,顕著,けんちょ,remarkable / noticeable,その傾向は近年顕著になっている。,That trend has become noticeable in recent years.,顕著な変化
+N1,遂げる,とげる,to accomplish / to achieve,研究は大きな発展を遂げた。,The research achieved major progress.,発展を遂げる
+N1,伴う,ともなう,to accompany / to come with,責任を伴う仕事です。,It is a job that comes with responsibility.,責任を伴う
+N1,懸念,けねん,concern / worry,安全性への懸念が高まっている。,Concerns about safety are growing.,懸念を示す
+N1,見込む,みこむ,to anticipate / to expect,成長が見込まれる分野だ。,It is a field where growth is expected.,成長を見込む
+N1,遂行,すいこう,execution / carrying out,計画を遂行するために努力した。,Made efforts to carry out the plan.,任務を遂行する
+N1,阻害,そがい,obstruction / inhibition,開発を阻害する要因を取り除く。,Remove factors that obstruct development.,発展を阻害する
+N1,顕在化,けんざいか,becoming apparent / surfacing,問題が顕在化してきた。,The problem has become apparent.,問題が顕在化する
+N1,概念,がいねん,concept / notion,新しい概念を導入した。,A new concept was introduced.,概念を理解する
+N1,抽象,ちゅうしょう,abstract / abstraction,抽象的な説明では分かりにくい。,Abstract explanations are hard to understand.,抽象的な
+N1,根本,こんぽん,root / fundamental,問題の根本を解決する必要がある。,It is necessary to solve the root of the problem.,根本的な原因
+N1,culminate,きわめる,to master / to reach the extreme,技術を極める職人だ。,A craftsman who masters the technique.,技術を極める
+N1,介在,かいざい,intervention / involvement,第三者が介在することで解決した。,It was resolved through the intervention of a third party.,介在する
+N1,脆弱,ぜいじゃく,fragile / vulnerable,そのシステムは脆弱な部分がある。,That system has vulnerable parts.,脆弱な構造
+N1,齟齬,そご,discrepancy / contradiction,認識に齟齬が生じた。,A discrepancy arose in understanding.,齟齬をきたす
+N1,乖離,かいり,divergence / gap,理想と現実の乖離が大きい。,The gap between ideal and reality is large.,乖離が生じる
+N1,看過,かんか,overlooking / turning a blind eye,この問題は看過できない。,This problem cannot be overlooked.,看過できない
+N1,是正,ぜせい,correction / rectification,欠陥を是正するための措置を取った。,Measures were taken to correct the defect.,是正を求める
+N1,措置,そち,measure / step / action,緊急措置を講じる必要がある。,It is necessary to take emergency measures.,措置を講じる
+N1,言及,げんきゅう,reference / mention,報告書でその点に言及した。,That point was mentioned in the report.,言及する
+N1,整合,せいごう,consistency / coherence,データの整合性を確認する。,Confirm the consistency of the data.,整合性を保つ
+N1,裏付け,うらづけ,backing / substantiation,その主張には裏付けがある。,That claim has substantiation.,裏付けを取る
+N1,網羅,もうら,comprehensive coverage,すべての可能性を網羅した。,All possibilities were comprehensively covered.,網羅する
+N1,抑制,よくせい,suppression / restraint,コストを抑制する方法を探った。,Searched for ways to suppress costs.,抑制を図る
+N1,喚起,かんき,arousal / evocation,注意を喚起するための標識だ。,It is a sign to arouse attention.,注意を喚起する
+N1,帰結,きけつ,conclusion / result,その行動の帰結は明らかだ。,The conclusion of that action is clear.,帰結する
+N1,起因,きいん,cause / origin,事故は設計ミスに起因する。,The accident originates from a design error.,起因する
+N1,見解,けんかい,view / opinion,専門家の見解を求めた。,The expert's view was sought.,見解を示す
+N1,考慮,こうりょ,consideration,すべての要素を考慮した。,All factors were taken into consideration.,考慮に入れる
+N1,示唆,しさ,suggestion / implication,その結果は改善の余地を示唆している。,The result implies room for improvement.,示唆する
+N1,実態,じったい,actual condition / reality,問題の実態を調査する。,Investigate the actual condition of the problem.,実態を把握する
+N1,収束,しゅうそく,convergence / settlement,問題が収束に向かっている。,The problem is heading toward convergence.,収束する
+N1,主導,しゅどう,leadership / initiative,プロジェクトを主導した。,Led the project.,主導する
+N1,前提,ぜんてい,premise / precondition,それを前提として話を進める。,Proceed with the discussion based on that premise.,前提とする
+N1,相互,そうご,mutual / reciprocal,相互理解が重要だ。,Mutual understanding is important.,相互に
+N1,端的,たんてき,straightforward / concise,端的に説明してください。,Please explain concisely.,端的に言う
+N1,抵触,ていしょく,conflict / violation,その行為は規則に抵触する。,That action conflicts with the rules.,規則に抵触する
+N1,展開,てんかい,development / deployment,計画を展開する段階だ。,It is the stage to develop the plan.,展開する
+N1,導出,どうしゅつ,derivation / deduction,結論を導出した。,A conclusion was derived.,導出する
+N1,比例,ひれい,proportion,努力に比例して結果が出る。,Results come in proportion to effort.,比例する
